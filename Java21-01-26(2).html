@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JS Problems</title>
+<style>
+body{font-family:Arial;margin:20px;}
+.problem{border:1px solid #ddd;padding:10px;margin:5px;}
+input{margin:5px;padding:5px;}
+button{margin:2px;padding:5px;}
+</style>
+</head>
+<body>
+
+<h1>50 JavaScript Problems</h1>
+
+<!-- Problem 1 -->
+<div class="problem">
+<h3>1. Even or Odd</h3>
+<input id="p1" type="number" placeholder="Enter number">
+<button onclick="alert(p1.value%2==0?'Even':'Odd')">Check</button>
+</div>
+
+<!-- Problem 2 -->
+<div class="problem">
+<h3>2. Greater Number</h3>
+<input id="p2a" placeholder="First"> <input id="p2b" placeholder="Second">
+<button onclick="let a=+p2a.value,b=+p2b.value;alert(a>b?a:b+' is greater')">Compare</button>
+</div>
+
+<!-- Problem 3 -->
+<div class="problem">
+<h3>3. Highest of Three</h3>
+<input id="p3a" placeholder="Mark1"> <input id="p3b" placeholder="Mark2"> <input id="p3c" placeholder="Mark3">
+<button onclick="let m=[+p3a.value,+p3b.value,+p3c.value];alert('Highest: '+Math.max(...m))">Find</button>
+</div>
+
+<!-- Problem 4 -->
+<div class="problem">
+<h3>4. Positive/Negative/Zero</h3>
+<input id="p4" type="number" placeholder="Number">
+<button onclick="let n=+p4.value;alert(n>0?'Positive':n<0?'Negative':'Zero')">Check</button>
+</div>
+
+<!-- Problem 5 -->
+<div class="problem">
+<h3>5. Sum 1 to N</h3>
+<input id="p5" type="number" placeholder="Enter N">
+<button onclick="let n=+p5.value;alert((n*(n+1))/2)">Sum</button>
+</div>
+
+<!-- Problem 6 -->
+<div class="problem">
+<h3>6. Reverse Number</h3>
+<input id="p6" placeholder="Number">
+<button onclick="alert(p6.value.split('').reverse().join(''))">Reverse</button>
+</div>
+
+<!-- Problem 7 -->
+<div class="problem">
+<h3>7. Reverse Word</h3>
+<input id="p7" placeholder="Word">
+<button onclick="alert(p7.value.split('').reverse().join(''))">Reverse</button>
+</div>
+
+<!-- Problem 8 -->
+<div class="problem">
+<h3>8. Palindrome Check</h3>
+<input id="p8" placeholder="Word">
+<button onclick="let w=p8.value;alert(w==w.split('').reverse().join('')?'Palindrome':'Not palindrome')">Check</button>
+</div>
+
+<!-- Problem 9 -->
+<div class="problem">
+<h3>9. Count Vowels</h3>
+<input id="p9" placeholder="Sentence">
+<button onclick="let s=p9.value.toLowerCase();alert(s.match(/[aeiou]/g)?.length||0)">Count</button>
+</div>
+
+<!-- Problem 10 -->
+<div class="problem">
+<h3>10. Factorial</h3>
+<input id="p10" type="number" placeholder="Number">
+<button onclick="let n=+p10.value, f=1; for(let i=1;i<=n;i++)f*=i; alert(f)">Factorial</button>
+</div>
+
+<!-- Problem 11 -->
+<div class="problem">
+<h3>11. Fibonacci</h3>
+<input id="p11" type="number" placeholder="N">
+<button onclick="let n=+p11.value, fib=[0,1]; for(let i=2;i<n;i++) fib[i]=fib[i-1]+fib[i-2]; alert(fib.slice(0,n))">Fibonacci</button>
+</div>
+
+<!-- Problem 12 -->
+<div class="problem">
+<h3>12. Prime Check</h3>
+<input id="p12" type="number" placeholder="Number">
+<button onclick="let n=+p12.value, prime=true; for(let i=2;i<n;i++)if(n%i==0)prime=false; alert(prime?'Prime':'Not prime')">Check</button>
+</div>
+
+<!-- Problem 13 -->
+<div class="problem">
+<h3>13. Count Digits</h3>
+<input id="p13" placeholder="Number">
+<button onclick="alert(p13.value.length)">Count</button>
+</div>
+
+<!-- Problem 14 -->
+<div class="problem">
+<h3>14. Sum of Digits</h3>
+<input id="p14" placeholder="Number">
+<button onclick="let sum=0; for(let d of p14.value) sum+=+d; alert(sum)">Sum</button>
+</div>
+
+<!-- Problem 15 -->
+<div class="problem">
+<h3>15. Celsius to Fahrenheit</h3>
+<input id="p15" placeholder="Celsius">
+<button onclick="alert((+p15.value*9/5+32)+'°F')">Convert</button>
+</div>
+
+<!-- Problem 16 -->
+<div class="problem">
+<h3>16. Array Average</h3>
+<input id="p16" placeholder="Numbers (comma separated)">
+<button onclick="let arr=p16.value.split(',').map(Number); alert(arr.reduce((a,b)=>a+b)/arr.length)">Average</button>
+</div>
+
+<!-- Problem 17 -->
+<div class="problem">
+<h3>17. Highest Value in Array</h3>
+<input id="p17" placeholder="Numbers (comma)">
+<button onclick="let arr=p17.value.split(',').map(Number); alert(Math.max(...arr))">Max</button>
+</div>
+
+<!-- Problem 18 -->
+<div class="problem">
+<h3>18. Lowest Value in Array</h3>
+<input id="p18" placeholder="Numbers (comma)">
+<button onclick="let arr=p18.value.split(',').map(Number); alert(Math.min(...arr))">Min</button>
+</div>
+
+<!-- Problem 19 -->
+<div class="problem">
+<h3>19. Count Even Numbers</h3>
+<input id="p19" placeholder="Numbers (comma)">
+<button onclick="let arr=p19.value.split(',').map(Number); alert(arr.filter(n=>n%2==0).length)">Count Evens</button>
+</div>
+
+<!-- Problem 20 -->
+<div class="problem">
+<h3>20. Unique Values</h3>
+<input id="p20" placeholder="Numbers (comma)">
+<button onclick="let arr=p20.value.split(','); alert([...new Set(arr)])">Unique</button>
+</div>
+
+<!-- Problem 21 -->
+<div class="problem">
+<h3>21. Leap Year Check</h3>
+<input id="p21" type="number" placeholder="Year">
+<button onclick="let y=+p21.value; alert((y%4==0&&y%100!=0)||y%400==0?'Leap year':'Not leap year')">Check</button>
+</div>
+
+<!-- Problem 22 -->
+<div class="problem">
+<h3>22. Sort Ascending</h3>
+<input id="p22" placeholder="Numbers (comma)">
+<button onclick="let arr=p22.value.split(',').map(Number); alert(arr.sort((a,b)=>a-b))">Sort</button>
+</div>
+
+<!-- Problem 23 -->
+<div class="problem">
+<h3>23. Swap Without Variable</h3>
+<input id="p23a" value="5"> <input id="p23b" value="10">
+<button onclick="let a=+p23a.value,b=+p23b.value; [a,b]=[b,a]; p23a.value=a; p23b.value=b; alert('Swapped')">Swap</button>
+</div>
+
+<!-- Problem 24 -->
+<div class="problem">
+<h3>24. String Length Without length()</h3>
+<input id="p24" placeholder="String">
+<button onclick="let count=0; for(let c of p24.value) count++; alert(count)">Length</button>
+</div>
+
+<!-- Problem 25 -->
+<div class="problem">
+<h3>25. Word Count</h3>
+<input id="p25" placeholder="Sentence">
+<button onclick="alert(p25.value.split(' ').length)">Count Words</button>
+</div>
+
+<!-- Problem 26 -->
+<div class="problem">
+<h3>26. Anagram Check</h3>
+<input id="p26a" placeholder="Word1"> <input id="p26b" placeholder="Word2">
+<button onclick="let a=p26a.value.toLowerCase().split('').sort().join(''), b=p26b.value.toLowerCase().split('').sort().join(''); alert(a==b?'Anagram':'Not anagram')">Check</button>
+</div>
+
+<!-- Problem 27 -->
+<div class="problem">
+<h3>27. Second Largest</h3>
+<input id="p27" placeholder="Numbers (comma)">
+<button onclick="let arr=p27.value.split(',').map(Number); let unique=[...new Set(arr)]; unique.sort((a,b)=>b-a); alert(unique[1]||'None')">Second Largest</button>
+</div>
+
+<!-- Problem 28 -->
+<div class="problem">
+<h3>28. Merge Arrays Without Duplicates</h3>
+<input id="p28a" placeholder="Array1"> <input id="p28b" placeholder="Array2">
+<button onclick="let a=p28a.value.split(','), b=p28b.value.split(','); alert([...new Set([...a,...b])])">Merge</button>
+</div>
+
+<!-- Problem 29 -->
+<div class="problem">
+<h3>29. Count Each Value</h3>
+<input id="p29" placeholder="Values (comma)">
+<button onclick="let arr=p29.value.split(','); let count={}; arr.forEach(v=>count[v]=(count[v]||0)+1); alert(JSON.stringify(count))">Count</button>
+</div>
+
+<!-- Problem 30 -->
+<div class="problem">
+<h3>30. First Non-repeating Character</h3>
+<input id="p30" placeholder="Word">
+<button onclick="let s=p30.value; for(let c of s) if(s.indexOf(c)==s.lastIndexOf(c)){alert(c); return}; alert('None')">Find</button>
+</div>
+
+<!-- Problem 31 -->
+<div class="problem">
+<h3>31. Flatten Array</h3>
+<button onclick="let arr=[1,[2,3],[4]]; alert(arr.flat())">Flatten [1,[2,3],[4]]</button>
+</div>
+
+<!-- Problem 32 -->
+<div class="problem">
+<h3>32. Truthy Values Only</h3>
+<button onclick="let arr=[0,1,false,2,'',3]; alert(arr.filter(Boolean))">Filter [0,1,false,2,'',3]</button>
+</div>
+
+<!-- Problem 33 -->
+<div class="problem">
+<h3>33. Common Values</h3>
+<input id="p33a" placeholder="Array1"> <input id="p33b" placeholder="Array2">
+<button onclick="let a=p33a.value.split(','), b=p33b.value.split(','); alert(a.filter(v=>b.includes(v)))">Common</button>
+</div>
+
+<!-- Problem 34 -->
+<div class="problem">
+<h3>34. Rotate Array by K</h3>
+<input id="p34a" placeholder="Array"> <input id="p34k" placeholder="K" type="number">
+<button onclick="let arr=p34a.value.split(','), k=+p34k.value; for(let i=0;i<k;i++) arr.unshift(arr.pop()); alert(arr)">Rotate</button>
+</div>
+
+<!-- Problem 35 -->
+<div class="problem">
+<h3>35. Longest Word</h3>
+<input id="p35" placeholder="Sentence">
+<button onclick="let words=p35.value.split(' '); let longest=words.reduce((a,b)=>a.length>b.length?a:b); alert(longest)">Longest</button>
+</div>
+
+<!-- Problem 36 -->
+<div class="problem">
+<h3>36. Title Case</h3>
+<input id="p36" placeholder="Sentence">
+<button onclick="alert(p36.value.split(' ').map(w=>w.charAt(0).toUpperCase()+w.slice(1)).join(' '))">Title Case</button>
+</div>
+
+<!-- Problem 37 -->
+<div class="problem">
+<h3>37. All Unique Characters</h3>
+<input id="p37" placeholder="String">
+<button onclick="let s=p37.value; alert(new Set(s).size==s.length?'All unique':'Has duplicates')">Check</button>
+</div>
+
+<!-- Problem 38 -->
+<div class="problem">
+<h3>38. Group by Type</h3>
+<button onclick="let arr=[1,'a',true,2,'b']; let grouped={}; arr.forEach(v=>{let type=typeof v; grouped[type]=grouped[type]||[]; grouped[type].push(v)}); alert(JSON.stringify(grouped))">Group [1,'a',true,2,'b']</button>
+</div>
+
+<!-- Problem 39 -->
+<div class="problem">
+<h3>39. Missing Number</h3>
+<input id="p39" placeholder="Sequence (comma)">
+<button onclick="let arr=p39.value.split(',').map(Number).sort((a,b)=>a-b); let missing; for(let i=0;i<arr.length-1;i++)if(arr[i+1]-arr[i]>1)missing=arr[i]+1; alert(missing||'No missing')">Find Missing</button>
+</div>
+
+<!-- Problem 40 -->
+<div class="problem">
+<h3>40. Character Frequency</h3>
+<input id="p40" placeholder="String">
+<button onclick="let s=p40.value, freq={}; for(let c of s) freq[c]=(freq[c]||0)+1; alert(JSON.stringify(freq))">Frequency</button>
+</div>
+
+<!-- Problem 41 -->
+<div class="problem">
+<h3>41. Uppercase All Words</h3>
+<input id="p41" placeholder="Words (comma)">
+<button onclick="alert(p41.value.split(',').map(w=>w.toUpperCase()))">Uppercase</button>
+</div>
+
+<!-- Problem 42 -->
+<div class="problem">
+<h3>42. Check if Sorted</h3>
+<input id="p42" placeholder="Numbers (comma)">
+<button onclick="let arr=p42.value.split(',').map(Number); let sorted=true; for(let i=0;i<arr.length-1;i++) if(arr[i]>arr[i+1])sorted=false; alert(sorted?'Sorted':'Not sorted')">Check</button>
+</div>
+
+<!-- Problem 43 -->
+<div class="problem">
+<h3>43. Split Array into Chunks</h3>
+<input id="p43a" placeholder="Array"> <input id="p43s" placeholder="Size">
+<button onclick="let arr=p43a.value.split(','), size=+p43s.value, chunks=[]; for(let i=0;i<arr.length;i+=size)chunks.push(arr.slice(i,i+size)); alert(JSON.stringify(chunks))">Split</button>
+</div>
+
+<!-- Problem 44 -->
+<div class="problem">
+<h3>44. Remove Value from Array</h3>
+<input id="p44a" placeholder="Array"> <input id="p44v" placeholder="Value to remove">
+<button onclick="let arr=p44a.value.split(','), val=p44v.value; alert(arr.filter(v=>v!=val))">Remove</button>
+</div>
+
+<!-- Problem 45 -->
+<div class="problem">
+<h3>45. Common in All Arrays</h3>
+<input id="p45a" placeholder="Array1"> <input id="p45b" placeholder="Array2"> <input id="p45c" placeholder="Array3">
+<button onclick="let a=p45a.value.split(','), b=p45b.value.split(','), c=p45c.value.split(','); alert(a.filter(v=>b.includes(v)&&c.includes(v)))">Common All</button>
+</div>
+
+<!-- Problem 46 -->
+<div class="problem">
+<h3>46. Random Number in Range</h3>
+<input id="p46a" placeholder="Min"> <input id="p46b" placeholder="Max">
+<button onclick="let min=+p46a.value, max=+p46b.value; alert(Math.floor(Math.random()*(max-min+1))+min)">Random</button>
+</div>
+
+<!-- Problem 47 -->
+<div class="problem">
+<h3>47. Email Validation</h3>
+<input id="p47" placeholder="Email">
+<button onclick="alert(p47.value.includes('@')&&p47.value.includes('.')?'Valid':'Invalid')">Validate</button>
+</div>
+
+<!-- Problem 48 -->
+<div class="problem">
+<h3>48. Student Marks Total & Average</h3>
+<input id="p48" placeholder="Marks (comma)">
+<button onclick="let marks=p48.value.split(',').map(Number); let total=marks.reduce((a,b)=>a+b); alert('Total: '+total+', Average: '+(total/marks.length))">Calculate</button>
+</div>
+
+<!-- Problem 49 -->
+<div class="problem">
+<h3>49. Sort Objects by Property</h3>
+<button onclick="let people=[{name:'John',age:25},{name:'Jane',age:30}]; alert(JSON.stringify(people.sort((a,b)=>a.age-b.age)))">Sort by Age</button>
+</div>
+
+<!-- Problem 50 -->
+<div class="problem">
+<h3>50. Array Copy Without Reference</h3>
+<button onclick="let arr=[1,2,3]; let copy=[...arr]; copy[0]=99; alert('Original: '+arr+', Copy: '+copy)">Test Copy</button>
+</div>
+
+</body>
+</html>
